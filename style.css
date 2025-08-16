@@ -1,0 +1,261 @@
+*{
+    margin: 0px;
+    box-sizing: border-box;    /* when a content is typed, it is in the form of a box. the box size is the size of the content. when [  box-sizing: border-box;] is given ,there will be not only the box size,there will also be a little amount of padding */
+
+}
+#container{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+nav{
+    display: flex;          /* HOME..ABOUT...CAME UP */
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 100PX;
+    font-size: 20px;
+}    
+.logo{
+    width: 120px;
+}
+ 
+.list-items{
+    list-style: none;    /* to remove points or bullettin */
+    display: inline;
+    margin: 0px 20px;
+}
+.links{
+    text-decoration: none;   /* to remove undertline */
+    color: black;
+    font-weight: 700;
+
+}
+.links:hover{       /* when mouse pointer visits a link,what all happens */
+    text-decoration: underline;
+    color: red;
+}
+
+/* HOME */
+.home-contents{
+    margin: 13% 0px 0px 8%;
+    font-size: 40px;
+}
+#username{
+    font-size: 50px;
+    margin-bottom: 20px;
+    
+}
+#Lname{
+    color: orange;
+}
+#user-details{
+    line-height: 1.2;
+    font-family: "Dancing Script", cursive;
+    font-size: 30px;
+    margin-top: 30px;
+}
+#download{
+    text-decoration: none;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    display: inline-block;
+    margin-top: 30px;
+    border-radius: 10px; 
+    font-size: 20px;
+}
+.home-images{
+    width: 45%;
+    height: 75%;
+    position: absolute;
+    right: 30px;
+    bottom: 0px;
+}
+.group1{
+    position: absolute;
+    height: 100%;     /* the height of parent(home-image)is giben by 75%. here we neeed the exact height of parent.therefore here we give 100% */
+    bottom: 0px;      /* for movement of 2 pictures */
+    left: 50%;
+    transform: translateX(-50%);
+    transition: bottom 1s,left 2s;
+  }  
+.home-images:hover #shape{
+    bottom: 80px;
+}
+.home-images:hover #girl{
+    left: 40%;
+}
+
+/* about */
+#about{
+    margin: 15% 8% 0px 8%;
+}
+.section-head{
+    text-align: center;
+}
+.main-head{
+    font-size: 30px;
+}
+.sub-head{
+    font-size: 20px;
+    color: rgb(70, 233, 70);
+} 
+.about-body{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 50px;
+    align-items: center ;
+}
+.about-img>img{
+    width: 80%;
+}
+.about-content{
+    font-size: 20px;
+    text-align: justify;
+    font-family: "Lobster Two", sans-serif;
+    
+}
+.informations{
+    margin-top: 1.3rem;   /* space b/w content and info */
+}
+.info-box{
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+.info-box>span{
+    margin-left: 1rem;      /* space b/w icon and wordings (i.e., user-icon and anna steel ) */
+}
+
+/* skills */
+#skill{
+    margin: 8% 8% 0px 8%;   /* top right bottom left */
+}
+.skill-content{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 2rem;
+    margin-top: 20px;
+    align-items: center;
+}
+
+#myskill-img{
+    width: 100%;
+}
+.bars{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0px;   /* (top & bottom :1rem) (left & right: 0px) */
+    position: relative;
+}
+.bar-head 
+.bar-percent{
+    font-weight: 500;
+    font-size: 1.2rem;
+}
+.base-bar{              /* black color bar  */
+    background-color: black;
+    height: 0.5rem; /* if height and width is not given,it will not be visible  */
+    width: 100%;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 0px;
+}
+.html-bar{               /* orangr color bar  */   
+    background-color: orange;
+    width: 92%;
+}
+.css-bar{               /* orangr color bar  */   
+    background-color: orange;
+    width: 80%;
+}
+.js-bar{               /* orangr color bar  */   
+    background-color: orange;
+    width: 72%;
+}
+.react-bar{               /* orangr color bar  */   
+    background-color: orange;
+    width: 90%;
+}
+  /*contact  */
+  #contact{
+    margin: 0px 8%;
+  }
+  .icon-collections{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+  }
+  .icon{
+    /* border: solid; */
+    /* the width & height should be equal. then if we give border radius 50%,we get circle */
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    /* to bring the icons in the center of the circle */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 10px;   /* to have space b/w circles */
+  }
+
+.icon:hover{
+background-image: linear-gradient( to bottom right, white,yellow,orange,red);
+}
+.brands{/* after copy pasting icon link,an extra brands is added */
+                                            /* --------- */
+    color: black;
+    font-size: 30px;
+}
+.icon:hover .brands{
+    color: white;
+    animation: rotate 3s;    /* do 2nd */
+}
+/* ---animations--- */
+@keyframes rotate{           /* do 1st */
+    0%{
+        transform: rotate(30deg);
+    }
+    25%{
+        transform: rotate(-30deg);
+    }
+    50%{
+        transform: rotate(30deg);
+    }
+    75%{
+        transform: rotate(-30deg);
+    }
+    100%{
+        transform: rotate(30deg);
+    }
+}
+/* footer */
+footer{
+    margin: 8%;
+}
+#copyright{
+    font-weight: 600;
+    text-align: center;
+}
+.up-arrow{
+    float: right;
+    margin: -40px 30px 30px 0px;
+}
+
+/* smooth scrolling */
+html{
+    scroll-behavior:smooth;
+}
+
+/* accessing scroll bar */
+::-webkit-scrollbar{
+    width: 10px;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb{
+    background-color: rgb(245, 181, 62);
+    border-radius: 10px;
+}

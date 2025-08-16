@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    
+    <link rel="stylesheet" href="./style.css">
+
+<!-- font awesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<!-- google font cdn-->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Lilita+One&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+AU+QLD:wght@100..400&display=swap" rel="stylesheet">
+
+<!-- aos animation css cdn link-->
+ <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+<!-- aos animaton cdn script -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<!-- aos animation cdn -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+</head>
+
+<body>
+    <div id="container">
+        <!-- Navigation Bar -->
+         <nav>
+            <!-- logo -->
+             <img  class="logo" src="./Images/logo.jpg" alt="logo">
+             
+             <!-- links -->
+              <ul>
+                <li class="list-items"><a class="links" href="#home">HOME</a></li>     <!-- here ,we have given list,then grouped the 4 list using same class,then provided link for HOME,ABOUT, ....-->
+                <li class="list-items"><a class="links" href="#about">ABOUT</a></li>
+                <li class="list-items"><a class="links" href="#skill">SKILL</a></li>
+                <li class="list-items"><a class="links" href="#contact">CONTACT</a></li>
+              </ul>
+         </nav>
+        <!-- Home -->
+         <section id="home">
+            <div class="home-contents">
+                <h1  class="animate_animated animate_slideInDown" id="username">I'm Anna <span id="Lname"> S.M.</span></h1>
+                <p id="user-details">
+                    This is my official Portfolio website to describe all <br>
+                    details and work experience in Web Development
+                </p>
+                <a id="download" href="./Images/CVpdf.pdf" download>DOWNLOAD CV</a>
+            </div>
+
+            <div class="home-images">
+                <img class="group1" id="shape" src="./Images/bg2.png" alt="shape">
+                 <img class="group1" id="girl" src="./Images/bg1.png" alt="girl">
+            </div>
+         </section>
+        <!-- About -->
+         <section id="about" >
+
+          <div class="section-head" >
+                <h2 class="main-head">About Me</h2>
+                <span class="sub-head" >Introduction</span>
+            </div>
+            <div class="about-body">
+                 <div data-aos="zoom-in-up" class="about-img" >
+                    <img src="./Images/about img.png" alt="no image">
+                 </div>
+               <div class="about-content">
+                     <p>I'm a passionate web developer skilled in HTML, CSS, JavaScript, and responsive design. I enjoy building clean, user-friendly websites and constantly learning new technologies. With a strong focus on performance and usability, I strive to create impactful digital experiences that blend creativity with functionality.</p>
+           
+                      <div class="informations">
+                            <div class="info-box">
+                               <i class="fa-solid fa-user"></i>
+                               <span>Anna S.M.</span>
+                            </div>
+                    
+                           <div class="info-box">
+                              <i class="fa-solid fa-phone"></i>
+                              <span>9995932255</span>
+                            </div>
+                    
+                            <div class="info-box">
+                               <i class="fa-solid fa-envelope"></i>
+                               <span>annasm@gmail.com</span>
+                           </div>
+                      </div>
+            </div>
+         </div>
+            
+         </section>
+        <!-- Skills -->
+         <section id="skill" >
+            <div class="section-head" >
+                <h2 class="main-head">Skills</h2>
+                <span class="sub-head" >My Skills</span>
+            </div>
+            <div class="skill-content">
+                <div class="progress-bars">
+                    <!-- HTML Progress Bar -->
+                     <div class="bars">
+                        <h3 class="bar-head">HTML</h3>           <!-- HTML (writing) -->
+                        <span class="bar-percent" >92%</span>    <!-- 92% (writing) -->
+                        <div class="base-bar"></div>             <!-- black color bar -->
+                        <div data-aos="zoom-out-right" class="html-bar base-bar"></div>    <!-- orange color bar and black together -->
+                     </div>
+                    <!-- CSS Progress Bar -->
+                      <div class="bars">
+                        <h3 class="bar-head">CSS</h3>           
+                        <span class="bar-percent" >80%</span>    
+                        <div class="base-bar"></div>             
+                        <div data-aos="zoom-out-right" class="css-bar base-bar"></div>    
+                     </div>
+                    <!-- JS Progress Bar -->
+                     <div class="bars">
+                        <h3 class="bar-head">JS</h3>           
+                        <span class="bar-percent" >72%</span>    
+                        <div class="base-bar"></div>             
+                        <div data-aos="zoom-out-right" class="js-bar base-bar"></div>    
+                     </div>
+                    <!-- REACT Progress Bar -->
+                     <div class="bars">
+                        <h3 class="bar-head">REACT</h3>           
+                        <span class="bar-percent" >90%</span>    
+                        <div class="base-bar"></div>             
+                        <div data-aos="zoom-out-right" class="react-bar base-bar"></div>    
+                     </div> 
+                </div>
+                <div class="skill-img">
+                    <img id="myskill-img" src="./Images/SKILLS.avif" alt="skill image">
+                </div>
+            </div>
+         </section>
+        <!-- Contact -->
+         <section id="contact">
+            <div class="section-head" >
+                <h2 class="main-head">Contacts</h2>
+                <span class="sub-head" >My Contacts</span>
+            </div>
+            <div class="icon-collections">
+                <!-- linked in -->
+                 <div class="icon">
+                    <a href="https://www.linkedin.com/in/anna-saji-mathew-876865227/" target="_blank"><i class="fa-brands fa-linkedin-in brands" ></i></a>
+                 </div>
+                <!-- git hub -->
+                 <div class="icon">
+                    <a href="https://github.com/annasajimathew" target="_blank"><i class="fa-brands fa-github brands"></i></a>
+                 </div>
+                <!-- twitter -->
+                 <div class="icon">
+                    <a href="https://x.com/" target="_blank"><i class="fa-brands fa-twitter brands"></i></a>
+                 </div>
+                <!-- facebook -->
+                 <div class="icon">
+                    <a href="https://www.facebook.com/anna.saji.18" target="_blank"><i class="fa-brands fa-facebook-f brands"></i></a>
+                 </div>
+                <!-- whatsapp -->
+                 <div class="icon">
+                    <a href="https://web.whatsapp.com/" target="_blank"><i class="fa-brands fa-whatsapp brands"></i></a>
+                 </div>
+                <!-- instagram -->
+                 <div class="icon">
+                    <a href="https://www.instagram.com/annasajimathew?igsh=NGlpcW9td3lrMXB3" target="_blank"><i class="fa-brands fa-instagram brands"></i></a>
+                 </div>
+                <!-- mail -->
+                 <div class="icon">
+                    <a href="mailto:annasajimathew2003@gmail.com" target="_blank"><i class="fa-solid fa-envelope brands"></i></a>
+                 </div>
+            </div>
+         </section>
+         <!-- footer -->
+          <footer>
+            <p id="copyright"> &copy; My Portfolio Website - August 2025, All Righta Reserved To &reg; Anna S.M</p>
+            <div class="icon up-arrow">
+                    <a href="#container"><i class="fa-solid fa-angle-up brands" ></i></a>
+                 </div>
+          </footer>
+    </div>
+    
+</body>
+<script>
+  AOS.init();
+</script>
+</html>
